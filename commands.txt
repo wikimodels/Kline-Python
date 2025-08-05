@@ -1,0 +1,5 @@
+-- isntalling packages
+poetry add vectorbt
+poetry add ccxt pandas python-dateutil python-binance backtrader quantstats pandas-ta statsmodels
+
+

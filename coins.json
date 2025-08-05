@@ -1,0 +1,5200 @@
+{
+  "binance": [
+    {
+      "symbol": "SOLUSDT",
+      "volume": 5084851057.3335,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sol.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "volume": 4164322579.4276,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xrp.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "MYXUSDT",
+      "volume": 2950289762.56431,
+      "exchanges": ["Binance"],
+      "logoUrl": "myx.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "ENAUSDT",
+      "volume": 1884181635.2068,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ena.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "volume": 1748287713.85722,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "doge.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "SUIUSDT",
+      "volume": 1166420767.41146,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sui.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "MAGICUSDT",
+      "volume": 1127068498.70687,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "magic.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "SPKUSDT",
+      "volume": 1051602171.9039501,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "spk.png",
+      "category": "I"
+    },
+    {
+      "symbol": "1000PEPEUSDT",
+      "volume": 884056125.600256,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pepe.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "FARTCOINUSDT",
+      "volume": 792522283.98892,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fartcoin.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "PENGUUSDT",
+      "volume": 789288568.117905,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pengu.png",
+      "category": "I"
+    },
+    {
+      "symbol": "LTCUSDT",
+      "volume": 782789187.0439999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ltc.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "volume": 640378923.104783,
+      "exchanges": ["Binance"],
+      "logoUrl": "pump.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "volume": 528839689.6077,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ada.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "volume": 482891283.28306,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hype.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "1000BONKUSDT",
+      "volume": 418683778.11856997,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bonk.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "TONUSDT",
+      "volume": 416530000.28168,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ton.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "volume": 410961705.673,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bnb.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "XLMUSDT",
+      "volume": 389399322.27165,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xlm.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "UNIUSDT",
+      "volume": 388982201.2378,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "uni.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "MUSDT",
+      "volume": 387355565.7717,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "m.webp",
+      "category": "I"
+    },
+    {
+      "symbol": "ESPORTSUSDT",
+      "volume": 382062734.7084,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "esports.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "volume": 369019838.68700004,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "avax.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "WIFUSDT",
+      "volume": 352564941.42560995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "wif.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "volume": 341739124.8515,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "link.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "VINEUSDT",
+      "volume": 338952516.57736,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vine.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "ZORAUSDT",
+      "volume": 317475970.33245003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zora.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "CFXUSDT",
+      "volume": 309134693.14207006,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cfx.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "HBARUSDT",
+      "volume": 308887487.13707995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hbar.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "CRVUSDT",
+      "volume": 303788354.80429995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "crv.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "BCHUSDT",
+      "volume": 300441614.38600004,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bch.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "volume": 214456670.087,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "aave.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "volume": 207811701.01646,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "trump.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "TREEUSDT",
+      "volume": 193006923.1323,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tree.jpeg",
+      "category": "I"
+    },
+    {
+      "symbol": "SEIUSDT",
+      "volume": 182935062.1213,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sei.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "SPXUSDT",
+      "volume": 174978280.99940002,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "spx.png",
+      "category": "I"
+    },
+    {
+      "symbol": "ARBUSDT",
+      "volume": 162624473.73997998,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "arb.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "volume": 161923913.99997002,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ondo.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "WLDUSDT",
+      "volume": 160811405.4735,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "wld.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "INJUSDT",
+      "volume": 151563175.1431,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "inj.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "OPUSDT",
+      "volume": 143750438.94048,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "op.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "DOTUSDT",
+      "volume": 135708345.116,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dot.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "OMUSDT",
+      "volume": 135118096.857575,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "om.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "TIAUSDT",
+      "volume": 133018746.79439999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tia.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "volume": 126553127.91209999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "near.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "HYPERUSDT",
+      "volume": 125883597.3253,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hyper.png",
+      "category": "I"
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "volume": 124956141.55465001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sahara.png",
+      "category": "I"
+    },
+    {
+      "symbol": "RAREUSDT",
+      "volume": 123680803.87356,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rare.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "A2ZUSDT",
+      "volume": 121202025.96127099,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "a2z.png",
+      "category": "I"
+    },
+    {
+      "symbol": "TRXUSDT",
+      "volume": 120652684.11115001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "trx.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "NEIROETHUSDT",
+      "volume": 120640184.68767999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "",
+      "category": "I"
+    },
+    {
+      "symbol": "VIRTUALUSDT",
+      "volume": 118718329.97833,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "virtual.png",
+      "category": "I"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "volume": 116524529.01570001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tao.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "ETCUSDT",
+      "volume": 109467368.8468,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "etc.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "1000SHIBUSDT",
+      "volume": 102272978.532749,
+      "exchanges": ["Binance"],
+      "logoUrl": "shib.jpeg",
+      "category": "I"
+    },
+    {
+      "symbol": "ETHFIUSDT",
+      "volume": 101914701.59455,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ethfi.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "APTUSDT",
+      "volume": 96194103.36283,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "apt.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "1000FLOKIUSDT",
+      "volume": 88616474.69553001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "floki.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "MOODENGUSDT",
+      "volume": 86949658.81865,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "moodeng.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "OMNIUSDT",
+      "volume": 86428127.345,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "omni.png",
+      "category": "I"
+    },
+    {
+      "symbol": "LDOUSDT",
+      "volume": 86182971.0114,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ldo.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "ZRCUSDT",
+      "volume": 85035139.97426,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zrc.png",
+      "category": "I"
+    },
+    {
+      "symbol": "INITUSDT",
+      "volume": 81084980.3178,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "init.png",
+      "category": "I"
+    },
+    {
+      "symbol": "FILUSDT",
+      "volume": 80740155.2476,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fil.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "KERNELUSDT",
+      "volume": 80283421.72870001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kernel.png",
+      "category": "I"
+    },
+    {
+      "symbol": "POPCATUSDT",
+      "volume": 79697869.2823,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "popcat.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "ATOMUSDT",
+      "volume": 77936518.1644,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "atom.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "GALAUSDT",
+      "volume": 77150099.35700999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "gala.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "SOPHUSDT",
+      "volume": 74919108.028761,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "soph.png",
+      "category": "II"
+    },
+    {
+      "symbol": "ERAUSDT",
+      "volume": 70371103.8666,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "era.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "IPUSDT",
+      "volume": 69312190.78457901,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ip.png",
+      "category": "II"
+    },
+    {
+      "symbol": "ENSUSDT",
+      "volume": 68617739.0934,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ens.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "PNUTUSDT",
+      "volume": 66814861.77908,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pnut.jpeg",
+      "category": "II"
+    },
+    {
+      "symbol": "NAORISUSDT",
+      "volume": 65512455.5332,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "naoris.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "1000CATUSDT",
+      "volume": 62835648.09832,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cat.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "CUSDT",
+      "volume": 61539832.083009996,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "c.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "volume": 60591482.304800004,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "algo.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "HEIUSDT",
+      "volume": 56472221.67312,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hei.png",
+      "category": "II"
+    },
+    {
+      "symbol": "JUPUSDT",
+      "volume": 56002132.4481,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "jup.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "FUNUSDT",
+      "volume": 53370961.620962,
+      "exchanges": ["Binance"],
+      "logoUrl": "fun.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "PARTIUSDT",
+      "volume": 52012101.3905,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "parti.png",
+      "category": "II"
+    },
+    {
+      "symbol": "FETUSDT",
+      "volume": 51756677.2762,
+      "exchanges": ["Binance"],
+      "logoUrl": "fet.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "AI16ZUSDT",
+      "volume": 50499260.604310006,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ai16z.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "SYRUPUSDT",
+      "volume": 50364714.05673,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "syrup.png",
+      "category": "II"
+    },
+    {
+      "symbol": "TAUSDT",
+      "volume": 49456137.6167,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ta.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "MKRUSDT",
+      "volume": 48746107.609,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mkr.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "NEIROUSDT",
+      "volume": 46888209.3718599,
+      "exchanges": ["Binance"],
+      "logoUrl": "neiro.png",
+      "category": "II"
+    },
+    {
+      "symbol": "EIGENUSDT",
+      "volume": 45215705.753910005,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "eigen.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "ORDIUSDT",
+      "volume": 45069363.5409,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ordi.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "GUNUSDT",
+      "volume": 44385507.62118,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "gun.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "NEWTUSDT",
+      "volume": 43298717.029699996,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "newt.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "AGTUSDT",
+      "volume": 43222525.17448,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "agt.jpeg",
+      "category": "II"
+    },
+    {
+      "symbol": "AWEUSDT",
+      "volume": 40809588.264311,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "awe.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "FHEUSDT",
+      "volume": 40553844.076239996,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fhe.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "PENDLEUSDT",
+      "volume": 39414442.7191,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pendle.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "SUSDT",
+      "volume": 39223187.474999994,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "s.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "DOLOUSDT",
+      "volume": 39167148.451195,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dolo.png",
+      "category": "II"
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "volume": 38687145.340484,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "meme.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "BRETTUSDT",
+      "volume": 38573622.25318,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "brett.png",
+      "category": "II"
+    },
+    {
+      "symbol": "CVXUSDT",
+      "volume": 38224334.872099996,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cvx.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "DYDXUSDT",
+      "volume": 38015468.1208,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dydx.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "RENDERUSDT",
+      "volume": 37208829.4297,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "render.png",
+      "category": "II"
+    },
+    {
+      "symbol": "SYNUSDT",
+      "volume": 37058024.9686,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "syn.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "ALTUSDT",
+      "volume": 35352393.02954,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "alt.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "PAXGUSDT",
+      "volume": 33521080.276300002,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "paxg.png",
+      "category": "II"
+    },
+    {
+      "symbol": "JTOUSDT",
+      "volume": 33408088.8847,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "jto.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "KASUSDT",
+      "volume": 32799354.68581,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kas.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "SANDUSDT",
+      "volume": 32678066.487570003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sand.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "APEUSDT",
+      "volume": 32180371.8769,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ape.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "NOTUSDT",
+      "volume": 31756286.532578997,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "not.png",
+      "category": "II"
+    },
+    {
+      "symbol": "RESOLVUSDT",
+      "volume": 31454735.90261,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "resolv.png",
+      "category": "II"
+    },
+    {
+      "symbol": "CROSSUSDT",
+      "volume": 30190025.71306,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cross.png",
+      "category": "II"
+    },
+    {
+      "symbol": "ICPUSDT",
+      "volume": 30108069.2456,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "icp.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "volume": 29385698.140506,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "home.png",
+      "category": "II"
+    },
+    {
+      "symbol": "VETUSDT",
+      "volume": 28938465.536509,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vet.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "volume": 28468213.25355,
+      "exchanges": ["Binance"],
+      "logoUrl": "play.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "POLUSDT",
+      "volume": 28329893.622,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pol.png",
+      "category": "II"
+    },
+    {
+      "symbol": "BABYUSDT",
+      "volume": 27665614.64485,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "baby.png",
+      "category": "II"
+    },
+    {
+      "symbol": "BANANAS31USDT",
+      "volume": 27381465.737875,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bananas31.png",
+      "category": "II"
+    },
+    {
+      "symbol": "KAIAUSDT",
+      "volume": 27167452.8569,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kaia.png",
+      "category": "II"
+    },
+    {
+      "symbol": "1000000MOGUSDT",
+      "volume": 26968094.51421,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mog.png",
+      "category": "II"
+    },
+    {
+      "symbol": "ARUSDT",
+      "volume": 25698348.3972,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ar.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "TACUSDT",
+      "volume": 24253043.9641,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tac.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "TRBUSDT",
+      "volume": 24220959.7637,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "trb.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "XTZUSDT",
+      "volume": 23276597.0857,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xtz.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "SUSHIUSDT",
+      "volume": 23194301.6886,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sushi.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "1000000BOBUSDT",
+      "volume": 22845195.17644,
+      "exchanges": ["Binance"],
+      "logoUrl": "bob.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "XMRUSDT",
+      "volume": 22843953.2325,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xmr.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "BOMEUSDT",
+      "volume": 22796486.218062,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bome.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "HAEDALUSDT",
+      "volume": 22305296.214954,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "haedal.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "IOTXUSDT",
+      "volume": 22248261.509329997,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "iotx.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "USUALUSDT",
+      "volume": 22146186.9877,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "usual.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "1INCHUSDT",
+      "volume": 21964929.49,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "1inch.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "TURBOUSDT",
+      "volume": 21933341.3457009,
+      "exchanges": ["Binance"],
+      "logoUrl": "turbo.png",
+      "category": "III"
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "volume": 21904050.3391,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "icnt.png",
+      "category": "III"
+    },
+    {
+      "symbol": "HUSDT",
+      "volume": 21902457.61674,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "h.png",
+      "category": "III"
+    },
+    {
+      "symbol": "CAKEUSDT",
+      "volume": 21866023.6391,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cake.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "STRKUSDT",
+      "volume": 21655714.29358,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "strk.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "CKBUSDT",
+      "volume": 21551514.808327,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ckb.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "B3USDT",
+      "volume": 21331246.517591,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "b3.png",
+      "category": "III"
+    },
+    {
+      "symbol": "ASRUSDT",
+      "volume": 21243592.6477,
+      "exchanges": ["Binance"],
+      "logoUrl": "asr.png",
+      "category": "III"
+    },
+    {
+      "symbol": "1000SATSUSDT",
+      "volume": 21243049.9221055,
+      "exchanges": ["Binance"],
+      "logoUrl": "sats.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "GOATUSDT",
+      "volume": 21114208.55685,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "goat.png",
+      "category": "III"
+    },
+    {
+      "symbol": "AIXBTUSDT",
+      "volume": 20990032.649919998,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "aixbt.png",
+      "category": "III"
+    },
+    {
+      "symbol": "BDXNUSDT",
+      "volume": 20735807.44329,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bdxn.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "STXUSDT",
+      "volume": 20667031.5004,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "stx.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "PEOPLEUSDT",
+      "volume": 20650700.49449,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "people.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "CELOUSDT",
+      "volume": 20303011.1294,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "celo.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "VICUSDT",
+      "volume": 20269532.1839,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vic.jpeg",
+      "category": "III"
+    },
+    {
+      "symbol": "FLOWUSDT",
+      "volume": 19921952.0367,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "flow.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "HUMAUSDT",
+      "volume": 19737635.582154,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "huma.png",
+      "category": "III"
+    },
+    {
+      "symbol": "ALCHUSDT",
+      "volume": 19593377.50413,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "alch.png",
+      "category": "III"
+    },
+    {
+      "symbol": "MOVEUSDT",
+      "volume": 19347580.059100002,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "move.png",
+      "category": "III"
+    },
+    {
+      "symbol": "WUSDT",
+      "volume": 18551774.562339,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "w.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "NXPCUSDT",
+      "volume": 18539088.99534,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "nxpc.png",
+      "category": "III"
+    },
+    {
+      "symbol": "KNCUSDT",
+      "volume": 18399928.1141,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "knc.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "GRTUSDT",
+      "volume": 18074529.98805,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "grt.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "COMPUSDT",
+      "volume": 17734457.173,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "comp.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "KAITOUSDT",
+      "volume": 17607642.1711,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kaito.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "ARKMUSDT",
+      "volume": 17206448.5292,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "arkm.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "BIOUSDT",
+      "volume": 17062668.19965,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bio.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "BSWUSDT",
+      "volume": 17023332.24093,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bsw.png",
+      "category": "III"
+    },
+    {
+      "symbol": "RUNEUSDT",
+      "volume": 16888492.4073,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rune.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "DIAUSDT",
+      "volume": 16837996.8292,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dia.png",
+      "category": "III"
+    },
+    {
+      "symbol": "LAUSDT",
+      "volume": 16514238.10396,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "la.png",
+      "category": "III"
+    },
+    {
+      "symbol": "TSTUSDT",
+      "volume": 16052023.69322,
+      "exchanges": ["Binance"],
+      "logoUrl": "tst.png",
+      "category": "III"
+    },
+    {
+      "symbol": "BERAUSDT",
+      "volume": 15608006.2755,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bera.png",
+      "category": "III"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "volume": 15345298.7882,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "eth.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "IOUSDT",
+      "volume": 15258929.908400001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "io.png",
+      "category": "III"
+    },
+    {
+      "symbol": "TAIKOUSDT",
+      "volume": 15145049.012699999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "taiko.png",
+      "category": "III"
+    },
+    {
+      "symbol": "COOKIEUSDT",
+      "volume": 14987187.5891,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cookie.png",
+      "category": "III"
+    },
+    {
+      "symbol": "BLURUSDT",
+      "volume": 14880713.232590001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "blur.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "SKATEUSDT",
+      "volume": 14873152.78569,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "skate.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "JASMYUSDT",
+      "volume": 14865492.737874001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "jasmy.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "EPICUSDT",
+      "volume": 14671678.230320001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "epic.png",
+      "category": "III"
+    },
+    {
+      "symbol": "AEROUSDT",
+      "volume": 14354884.189410001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "aero.png",
+      "category": "III"
+    },
+    {
+      "symbol": "GRASSUSDT",
+      "volume": 14172590.80895,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "grass.png",
+      "category": "III"
+    },
+    {
+      "symbol": "AXSUSDT",
+      "volume": 14098459.969,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "axs.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "SXTUSDT",
+      "volume": 14058032.82595,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sxt.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "MANAUSDT",
+      "volume": 13900700.7175,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mana.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "PYTHUSDT",
+      "volume": 13738215.94347,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pyth.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "TUTUSDT",
+      "volume": 13659622.82442,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tut.png",
+      "category": "III"
+    },
+    {
+      "symbol": "MUBARAKUSDT",
+      "volume": 13656214.73684,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mubarak.png",
+      "category": "III"
+    },
+    {
+      "symbol": "BTCDOMUSDT",
+      "volume": 13651192.3,
+      "exchanges": ["Binance"],
+      "logoUrl": "",
+      "category": "III"
+    },
+    {
+      "symbol": "USDCUSDT",
+      "volume": 13529666.211576,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "usdc.png",
+      "category": "III"
+    },
+    {
+      "symbol": "DEEPUSDT",
+      "volume": 13501460.84254,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "deep.png",
+      "category": "III"
+    },
+    {
+      "symbol": "LPTUSDT",
+      "volume": 13490127.3427,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "lpt.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "IMXUSDT",
+      "volume": 13271880.4506,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "imx.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "FIDAUSDT",
+      "volume": 12947406.77647,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fida.png",
+      "category": "III"
+    },
+    {
+      "symbol": "ZROUSDT",
+      "volume": 12884574.65456,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zro.jpeg",
+      "category": "III"
+    },
+    {
+      "symbol": "TANSSIUSDT",
+      "volume": 12773660.46452,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tanssi.png",
+      "category": "III"
+    },
+    {
+      "symbol": "FORMUSDT",
+      "volume": 12698172.64498,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "form.png",
+      "category": "III"
+    },
+    {
+      "symbol": "WCTUSDT",
+      "volume": 12652825.9943,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "wct.png",
+      "category": "III"
+    },
+    {
+      "symbol": "NEOUSDT",
+      "volume": 12547991.341599999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "neo.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "FXSUSDT",
+      "volume": 12497982.77995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fxs.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "volume": 12151216.8448,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "btc.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "BROCCOLI714USDT",
+      "volume": 12121747.71303,
+      "exchanges": ["Binance"],
+      "logoUrl": "",
+      "category": "IV"
+    },
+    {
+      "symbol": "MASKUSDT",
+      "volume": 11945027.937,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mask.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "ZKUSDT",
+      "volume": 11872555.358169999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zk.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "IOTAUSDT",
+      "volume": 11824994.045400001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "iota.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "THETAUSDT",
+      "volume": 11784396.1778,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "theta.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "SWELLUSDT",
+      "volume": 11748681.10396,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "swell.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "ILVUSDT",
+      "volume": 11675464.0166,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ilv.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "RPLUSDT",
+      "volume": 11501754.518299999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rpl.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "DOGSUSDT",
+      "volume": 11426571.775952801,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dogs.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "CHILLGUYUSDT",
+      "volume": 11359516.109390002,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "chillguy.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "KAVAUSDT",
+      "volume": 11294588.193,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kava.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "GRIFFAINUSDT",
+      "volume": 11289376.565720001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "griffain.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "SWARMSUSDT",
+      "volume": 11288302.64423,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "swarms.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "REDUSDT",
+      "volume": 11261179.3713,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "red.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "SAGAUSDT",
+      "volume": 11148413.46171,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "saga.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "LQTYUSDT",
+      "volume": 11146149.80058,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "lqty.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "DOODUSDT",
+      "volume": 11094293.9489096,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dood.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "MELANIAUSDT",
+      "volume": 11031773.892349001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "melania.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "REZUSDT",
+      "volume": 10994331.27788,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rez.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "ACHUSDT",
+      "volume": 10861609.697828,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ach.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "SIGNUSDT",
+      "volume": 10860181.72123,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sign.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "HFTUSDT",
+      "volume": 10841699.27836,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hft.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "BANANAUSDT",
+      "volume": 10815030.7766,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "banana.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "PIPPINUSDT",
+      "volume": 10814746.26647,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pippin.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "SNXUSDT",
+      "volume": 10805595.0563,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "snx.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "GMTUSDT",
+      "volume": 10735628.10885,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "gmt.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "ORCAUSDT",
+      "volume": 10642927.0761,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "orca.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "OBOLUSDT",
+      "volume": 10635309.42894,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "obol.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "RAYSOLUSDT",
+      "volume": 10533376.90979,
+      "exchanges": ["Binance"],
+      "logoUrl": "",
+      "category": "IV"
+    },
+    {
+      "symbol": "AUCTIONUSDT",
+      "volume": 10503054.33263,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "auction.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "MANTAUSDT",
+      "volume": 10396045.42701,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "manta.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "SQDUSDT",
+      "volume": 10363955.3162,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sqd.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "ARCUSDT",
+      "volume": 10294812.996849999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "arc.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "1000LUNCUSDT",
+      "volume": 10256403.28686,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "lunc.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "MORPHOUSDT",
+      "volume": 9813301.8705,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "morpho.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "volume": 9574288.090691,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "portal.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "USTCUSDT",
+      "volume": 9522539.085863,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ustc.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "ALICEUSDT",
+      "volume": 9432528.8405,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "alice.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "CATIUSDT",
+      "volume": 9390179.23543,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cati.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "STOUSDT",
+      "volume": 9236216.57805,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sto.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "MAVUSDT",
+      "volume": 9110631.81717,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mav.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "ATHUSDT",
+      "volume": 9097217.05283,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ath.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "MEWUSDT",
+      "volume": 8979075.49571,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mew.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "AUSDT",
+      "volume": 8967776.56882,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "a.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "LAYERUSDT",
+      "volume": 8901604.92708,
+      "exchanges": ["Binance"],
+      "logoUrl": "layer.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "XAIUSDT",
+      "volume": 8743296.78008,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xai.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "AINUSDT",
+      "volume": 8657992.19945,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ain.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "SSVUSDT",
+      "volume": 8618532.73819,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ssv.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "volume": 8590083.8952,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "jellyjelly.webp",
+      "category": "IV"
+    },
+    {
+      "symbol": "AXLUSDT",
+      "volume": 8549757.24284,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "axl.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "LISTAUSDT",
+      "volume": 8459324.8357,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "lista.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "RVNUSDT",
+      "volume": 8415738.69975,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rvn.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "CETUSUSDT",
+      "volume": 8360121.62815,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cetus.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "CHZUSDT",
+      "volume": 8248177.93625,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "chz.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "HMSTRUSDT",
+      "volume": 8179745.0627208,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hmstr.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "PONKEUSDT",
+      "volume": 8076427.20222,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ponke.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "AVAAIUSDT",
+      "volume": 8040075.3111499995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "",
+      "category": "IV"
+    },
+    {
+      "symbol": "RSRUSDT",
+      "volume": 7832191.0023,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rsr.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "ANIMEUSDT",
+      "volume": 7821676.7199,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "anime.png",
+      "category": "V"
+    },
+    {
+      "symbol": "FLMUSDT",
+      "volume": 7814788.0609,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "flm.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BANUSDT",
+      "volume": 7810608.34366,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ban.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "EGLDUSDT",
+      "volume": 7505602.5159,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "egld.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "UXLINKUSDT",
+      "volume": 7466863.3813,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "uxlink.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "SOLVUSDT",
+      "volume": 7414925.4852599995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "solv.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "ZENUSDT",
+      "volume": 7402437.258400001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zen.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "ZEREBROUSDT",
+      "volume": 7388995.35912,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zerebro.png",
+      "category": "V"
+    },
+    {
+      "symbol": "SOONUSDT",
+      "volume": 7346089.27881,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "soon.png",
+      "category": "V"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "volume": 7310746.7974,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "qnt.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "WALUSDT",
+      "volume": 7310470.4313,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "wal.png",
+      "category": "V"
+    },
+    {
+      "symbol": "SUPERUSDT",
+      "volume": 7196357.3265,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "super.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "DEGENUSDT",
+      "volume": 7114091.440935001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "degen.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BBUSDT",
+      "volume": 7097847.62159,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bb.jpeg",
+      "category": "V"
+    },
+    {
+      "symbol": "GLMUSDT",
+      "volume": 7089262.67691,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "glm.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "FUSDT",
+      "volume": 7030205.502575,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "f.png",
+      "category": "V"
+    },
+    {
+      "symbol": "ROSEUSDT",
+      "volume": 6961068.04268,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rose.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "ONEUSDT",
+      "volume": 6945987.73546,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "one.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "OGUSDT",
+      "volume": 6893233.3403,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "og.png",
+      "category": "V"
+    },
+    {
+      "symbol": "DMCUSDT",
+      "volume": 6877693.533678,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "",
+      "category": "V"
+    },
+    {
+      "symbol": "PLUMEUSDT",
+      "volume": 6865389.2325,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "plume.png",
+      "category": "V"
+    },
+    {
+      "symbol": "ACTUSDT",
+      "volume": 6850784.63249,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "act.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "BUSDT",
+      "volume": 6802475.966080001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "b.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "DEXEUSDT",
+      "volume": 6737562.99801,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dexe.png",
+      "category": "V"
+    },
+    {
+      "symbol": "FISUSDT",
+      "volume": 6662529.73087,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fis.png",
+      "category": "V"
+    },
+    {
+      "symbol": "ANKRUSDT",
+      "volume": 6593203.42206,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ankr.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "UMAUSDT",
+      "volume": 6569194.5582,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "uma.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "AERGOUSDT",
+      "volume": 6538778.34973,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "aergo.png",
+      "category": "V"
+    },
+    {
+      "symbol": "TOKENUSDT",
+      "volume": 6423024.40211,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "token.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "THEUSDT",
+      "volume": 6299285.715050001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "the.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "MOCAUSDT",
+      "volume": 6209066.37423,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "moca.jpeg",
+      "category": "V"
+    },
+    {
+      "symbol": "1000CHEEMSUSDT",
+      "volume": 6207964.3591159,
+      "exchanges": ["Binance"],
+      "logoUrl": "cheems.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "1MBABYDOGEUSDT",
+      "volume": 6033279.8828171,
+      "exchanges": ["Binance"],
+      "logoUrl": "",
+      "category": "V"
+    },
+    {
+      "symbol": "AIUSDT",
+      "volume": 6007372.32424,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ai.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "HIPPOUSDT",
+      "volume": 5999340.0512109995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hippo.png",
+      "category": "V"
+    },
+    {
+      "symbol": "STORJUSDT",
+      "volume": 5998523.4255,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "storj.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "MINAUSDT",
+      "volume": 5960482.5831,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mina.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "GMXUSDT",
+      "volume": 5910794.76476,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "gmx.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "CYBERUSDT",
+      "volume": 5881459.9013,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cyber.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "KDAUSDT",
+      "volume": 5851400.07,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kda.png",
+      "category": "V"
+    },
+    {
+      "symbol": "TAGUSDT",
+      "volume": 5844650.8511809,
+      "exchanges": ["Binance"],
+      "logoUrl": "tag.png",
+      "category": "V"
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "volume": 5756378.08598,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bigtime.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "ZILUSDT",
+      "volume": 5675835.81675,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zil.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "KSMUSDT",
+      "volume": 5642247.4878,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ksm.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BMTUSDT",
+      "volume": 5636028.33505,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bmt.png",
+      "category": "V"
+    },
+    {
+      "symbol": "ZRXUSDT",
+      "volume": 5409666.6788,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zrx.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BRUSDT",
+      "volume": 5395425.51603,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "br.png",
+      "category": "V"
+    },
+    {
+      "symbol": "BIDUSDT",
+      "volume": 5393441.85359,
+      "exchanges": ["Binance"],
+      "logoUrl": "bid.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "MOVRUSDT",
+      "volume": 5289614.9047,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "movr.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "YFIUSDT",
+      "volume": 5252839.6702,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "yfi.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "ENJUSDT",
+      "volume": 5203004.74183,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "enj.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "QTUMUSDT",
+      "volume": 5188138.7182,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "qtum.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BATUSDT",
+      "volume": 5169188.676,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bat.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "MEUSDT",
+      "volume": 4998071.77489,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "me.png",
+      "category": "V"
+    },
+    {
+      "symbol": "SPELLUSDT",
+      "volume": 4979068.55338,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "spell.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "DASHUSDT",
+      "volume": 4833831.777799999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dash.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "TRUUSDT",
+      "volume": 4821902.34579,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tru.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BAKEUSDT",
+      "volume": 4810830.7299999995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bake.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "API3USDT",
+      "volume": 4796136.4706,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "api3.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "LUNA2USDT",
+      "volume": 4786047.3266,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "luna2.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "VANRYUSDT",
+      "volume": 4776270.88126,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vanry.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "COTIUSDT",
+      "volume": 4733641.42336,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "coti.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ZETAUSDT",
+      "volume": 4660524.7495,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zeta.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "SONICUSDT",
+      "volume": 4637714.670700001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sonic.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "DRIFTUSDT",
+      "volume": 4609458.4635,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "drift.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "VOXELUSDT",
+      "volume": 4594693.87943,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "voxel.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "1000RATSUSDT",
+      "volume": 4566211.95244,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rats.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "YGGUSDT",
+      "volume": 4546423.842,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ygg.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "IDUSDT",
+      "volume": 4523516.96331,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "id.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "DYMUSDT",
+      "volume": 4488693.00204,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dym.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "PIXELUSDT",
+      "volume": 4476939.32354,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pixel.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "HOOKUSDT",
+      "volume": 4460221.667950001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hook.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "WOOUSDT",
+      "volume": 4425639.577570001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "woo.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "PROMPTUSDT",
+      "volume": 4348105.6838,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "prompt.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "COWUSDT",
+      "volume": 4302010.6618,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cow.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "LRCUSDT",
+      "volume": 4212873.1164,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "lrc.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "METISUSDT",
+      "volume": 4212192.0998,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "metis.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "AEVOUSDT",
+      "volume": 4192864.30001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "aevo.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "C98USDT",
+      "volume": 4066101.0606000004,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "c98.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "KMNOUSDT",
+      "volume": 4027942.6034899997,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kmno.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "HIFIUSDT",
+      "volume": 3920787.52089,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hifi.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ARKUSDT",
+      "volume": 3872898.5545,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ark.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "BSVUSDT",
+      "volume": 3852634.7162,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bsv.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "XCNUSDT",
+      "volume": 3845351.47552,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xcn.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "JOEUSDT",
+      "volume": 3823307.51982,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "joe.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "volume": 3819085.7021,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zec.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "SHELLUSDT",
+      "volume": 3790702.8208000003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "shell.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "BEAMXUSDT",
+      "volume": 3699851.007414,
+      "exchanges": ["Binance"],
+      "logoUrl": "beamx.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "SLPUSDT",
+      "volume": 3698790.669141,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "slp.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ALPHAUSDT",
+      "volume": 3672862.83839,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "alpha.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "BELUSDT",
+      "volume": 3615260.0056,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bel.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "SXPUSDT",
+      "volume": 3572814.7258,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sxp.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "VELVETUSDT",
+      "volume": 3530527.16221,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "velvet.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "EDUUSDT",
+      "volume": 3520586.9382,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "edu.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "GASUSDT",
+      "volume": 3508211.0635,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "gas.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "TUSDT",
+      "volume": 3501033.41801,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "t.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "VANAUSDT",
+      "volume": 3476614.33434,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vana.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "PHBUSDT",
+      "volume": 3432241.6021999996,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "phb.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "CELRUSDT",
+      "volume": 3426940.61862,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "celr.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "ICXUSDT",
+      "volume": 3419489.2431,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "icx.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "NMRUSDT",
+      "volume": 3414565.3063000003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "nmr.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "NILUSDT",
+      "volume": 3382212.63653,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "nil.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "EPTUSDT",
+      "volume": 3350015.937488,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ept.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "OGNUSDT",
+      "volume": 3304553.4691999997,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ogn.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "BANDUSDT",
+      "volume": 3223916.8443,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "band.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ONTUSDT",
+      "volume": 3210634.8608,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ont.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "CHRUSDT",
+      "volume": 3160948.8939,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "chr.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "MTLUSDT",
+      "volume": 3125860.5121,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mtl.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "volume": 3104443.8718600003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vvv.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "MERLUSDT",
+      "volume": 3089125.74857,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "merl.jpeg",
+      "category": "VI"
+    },
+    {
+      "symbol": "SKLUSDT",
+      "volume": 3079944.93528,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "skl.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ATAUSDT",
+      "volume": 3069080.4257,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ata.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "CTKUSDT",
+      "volume": 3051393.2975,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ctk.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "XVGUSDT",
+      "volume": 3050809.0847630003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xvg.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "REIUSDT",
+      "volume": 3045705.27978,
+      "exchanges": ["Binance"],
+      "logoUrl": "rei.jpg",
+      "category": "VI"
+    }
+  ],
+  "bybit": [
+    {
+      "symbol": "SOLUSDT",
+      "volume": 5084851057.3335,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sol.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "volume": 4164322579.4276,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xrp.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "ENAUSDT",
+      "volume": 1884181635.2068,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ena.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "volume": 1748287713.85722,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "doge.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "SUIUSDT",
+      "volume": 1166420767.41146,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sui.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "MAGICUSDT",
+      "volume": 1127068498.70687,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "magic.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "SPKUSDT",
+      "volume": 1051602171.9039501,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "spk.png",
+      "category": "I"
+    },
+    {
+      "symbol": "1000PEPEUSDT",
+      "volume": 884056125.600256,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pepe.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "FARTCOINUSDT",
+      "volume": 792522283.98892,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fartcoin.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "PENGUUSDT",
+      "volume": 789288568.117905,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pengu.png",
+      "category": "I"
+    },
+    {
+      "symbol": "LTCUSDT",
+      "volume": 782789187.0439999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ltc.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "volume": 528839689.6077,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ada.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "volume": 482891283.28306,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hype.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "1000BONKUSDT",
+      "volume": 418683778.11856997,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bonk.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "TONUSDT",
+      "volume": 416530000.28168,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ton.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "volume": 410961705.673,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bnb.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "XLMUSDT",
+      "volume": 389399322.27165,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xlm.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "UNIUSDT",
+      "volume": 388982201.2378,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "uni.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "MUSDT",
+      "volume": 387355565.7717,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "m.webp",
+      "category": "I"
+    },
+    {
+      "symbol": "ESPORTSUSDT",
+      "volume": 382062734.7084,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "esports.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "volume": 369019838.68700004,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "avax.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "WIFUSDT",
+      "volume": 352564941.42560995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "wif.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "volume": 341739124.8515,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "link.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "VINEUSDT",
+      "volume": 338952516.57736,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vine.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "ZORAUSDT",
+      "volume": 317475970.33245003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zora.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "CFXUSDT",
+      "volume": 309134693.14207006,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cfx.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "HBARUSDT",
+      "volume": 308887487.13707995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hbar.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "CRVUSDT",
+      "volume": 303788354.80429995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "crv.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "BCHUSDT",
+      "volume": 300441614.38600004,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bch.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "PUMPFUNUSDT",
+      "volume": 225071004.6903,
+      "exchanges": ["Bybit"],
+      "logoUrl": "",
+      "category": "I"
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "volume": 214456670.087,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "aave.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "volume": 207811701.01646,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "trump.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "TREEUSDT",
+      "volume": 193006923.1323,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tree.jpeg",
+      "category": "I"
+    },
+    {
+      "symbol": "SEIUSDT",
+      "volume": 182935062.1213,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sei.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "SPXUSDT",
+      "volume": 174978280.99940002,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "spx.png",
+      "category": "I"
+    },
+    {
+      "symbol": "ARBUSDT",
+      "volume": 162624473.73997998,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "arb.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "volume": 161923913.99997002,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ondo.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "WLDUSDT",
+      "volume": 160811405.4735,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "wld.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "INJUSDT",
+      "volume": 151563175.1431,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "inj.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "OPUSDT",
+      "volume": 143750438.94048,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "op.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "DOTUSDT",
+      "volume": 135708345.116,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dot.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "OMUSDT",
+      "volume": 135118096.857575,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "om.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "TIAUSDT",
+      "volume": 133018746.79439999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tia.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "volume": 126553127.91209999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "near.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "HYPERUSDT",
+      "volume": 125883597.3253,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hyper.png",
+      "category": "I"
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "volume": 124956141.55465001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sahara.png",
+      "category": "I"
+    },
+    {
+      "symbol": "RAREUSDT",
+      "volume": 123680803.87356,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rare.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "A2ZUSDT",
+      "volume": 121202025.96127099,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "a2z.png",
+      "category": "I"
+    },
+    {
+      "symbol": "TRXUSDT",
+      "volume": 120652684.11115001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "trx.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "NEIROETHUSDT",
+      "volume": 120640184.68767999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "",
+      "category": "I"
+    },
+    {
+      "symbol": "VIRTUALUSDT",
+      "volume": 118718329.97833,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "virtual.png",
+      "category": "I"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "volume": 116524529.01570001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tao.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "ETCUSDT",
+      "volume": 109467368.8468,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "etc.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "ETHFIUSDT",
+      "volume": 101914701.59455,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ethfi.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "APTUSDT",
+      "volume": 96194103.36283,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "apt.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "1000FLOKIUSDT",
+      "volume": 88616474.69553001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "floki.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "MOODENGUSDT",
+      "volume": 86949658.81865,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "moodeng.jpg",
+      "category": "I"
+    },
+    {
+      "symbol": "OMNIUSDT",
+      "volume": 86428127.345,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "omni.png",
+      "category": "I"
+    },
+    {
+      "symbol": "LDOUSDT",
+      "volume": 86182971.0114,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ldo.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "ZRCUSDT",
+      "volume": 85035139.97426,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zrc.png",
+      "category": "I"
+    },
+    {
+      "symbol": "INITUSDT",
+      "volume": 81084980.3178,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "init.png",
+      "category": "I"
+    },
+    {
+      "symbol": "FILUSDT",
+      "volume": 80740155.2476,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fil.svg",
+      "category": "I"
+    },
+    {
+      "symbol": "KERNELUSDT",
+      "volume": 80283421.72870001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kernel.png",
+      "category": "I"
+    },
+    {
+      "symbol": "POPCATUSDT",
+      "volume": 79697869.2823,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "popcat.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "ATOMUSDT",
+      "volume": 77936518.1644,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "atom.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "GALAUSDT",
+      "volume": 77150099.35700999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "gala.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "SOPHUSDT",
+      "volume": 74919108.028761,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "soph.png",
+      "category": "II"
+    },
+    {
+      "symbol": "ERAUSDT",
+      "volume": 70371103.8666,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "era.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "IPUSDT",
+      "volume": 69312190.78457901,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ip.png",
+      "category": "II"
+    },
+    {
+      "symbol": "ENSUSDT",
+      "volume": 68617739.0934,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ens.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "PNUTUSDT",
+      "volume": 66814861.77908,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pnut.jpeg",
+      "category": "II"
+    },
+    {
+      "symbol": "NAORISUSDT",
+      "volume": 65512455.5332,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "naoris.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "1000CATUSDT",
+      "volume": 62835648.09832,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cat.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "CUSDT",
+      "volume": 61539832.083009996,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "c.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "volume": 60591482.304800004,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "algo.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "MNTUSDT",
+      "volume": 59717730.6627,
+      "exchanges": ["Bybit"],
+      "logoUrl": "mnt.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "HEIUSDT",
+      "volume": 56472221.67312,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hei.png",
+      "category": "II"
+    },
+    {
+      "symbol": "JUPUSDT",
+      "volume": 56002132.4481,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "jup.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "PARTIUSDT",
+      "volume": 52012101.3905,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "parti.png",
+      "category": "II"
+    },
+    {
+      "symbol": "AI16ZUSDT",
+      "volume": 50499260.604310006,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ai16z.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "SYRUPUSDT",
+      "volume": 50364714.05673,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "syrup.png",
+      "category": "II"
+    },
+    {
+      "symbol": "TAUSDT",
+      "volume": 49456137.6167,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ta.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "MKRUSDT",
+      "volume": 48746107.609,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mkr.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "EIGENUSDT",
+      "volume": 45215705.753910005,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "eigen.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "ORDIUSDT",
+      "volume": 45069363.5409,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ordi.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "GUNUSDT",
+      "volume": 44385507.62118,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "gun.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "NEWTUSDT",
+      "volume": 43298717.029699996,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "newt.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "AGTUSDT",
+      "volume": 43222525.17448,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "agt.jpeg",
+      "category": "II"
+    },
+    {
+      "symbol": "AWEUSDT",
+      "volume": 40809588.264311,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "awe.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "FHEUSDT",
+      "volume": 40553844.076239996,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fhe.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "PENDLEUSDT",
+      "volume": 39414442.7191,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pendle.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "SUSDT",
+      "volume": 39223187.474999994,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "s.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "DOLOUSDT",
+      "volume": 39167148.451195,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dolo.png",
+      "category": "II"
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "volume": 38687145.340484,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "meme.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "BRETTUSDT",
+      "volume": 38573622.25318,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "brett.png",
+      "category": "II"
+    },
+    {
+      "symbol": "CVXUSDT",
+      "volume": 38224334.872099996,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cvx.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "DYDXUSDT",
+      "volume": 38015468.1208,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dydx.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "RENDERUSDT",
+      "volume": 37208829.4297,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "render.png",
+      "category": "II"
+    },
+    {
+      "symbol": "SYNUSDT",
+      "volume": 37058024.9686,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "syn.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "ALTUSDT",
+      "volume": 35352393.02954,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "alt.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "PAXGUSDT",
+      "volume": 33521080.276300002,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "paxg.png",
+      "category": "II"
+    },
+    {
+      "symbol": "JTOUSDT",
+      "volume": 33408088.8847,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "jto.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "KASUSDT",
+      "volume": 32799354.68581,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kas.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "SANDUSDT",
+      "volume": 32678066.487570003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sand.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "APEUSDT",
+      "volume": 32180371.8769,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ape.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "NOTUSDT",
+      "volume": 31756286.532578997,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "not.png",
+      "category": "II"
+    },
+    {
+      "symbol": "SHIB1000USDT",
+      "volume": 31734346.121,
+      "exchanges": ["Bybit"],
+      "logoUrl": "shib1000.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "RESOLVUSDT",
+      "volume": 31454735.90261,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "resolv.png",
+      "category": "II"
+    },
+    {
+      "symbol": "CROSSUSDT",
+      "volume": 30190025.71306,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cross.png",
+      "category": "II"
+    },
+    {
+      "symbol": "ICPUSDT",
+      "volume": 30108069.2456,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "icp.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "volume": 29385698.140506,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "home.png",
+      "category": "II"
+    },
+    {
+      "symbol": "VETUSDT",
+      "volume": 28938465.536509,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vet.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "POLUSDT",
+      "volume": 28329893.622,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pol.png",
+      "category": "II"
+    },
+    {
+      "symbol": "BABYUSDT",
+      "volume": 27665614.64485,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "baby.png",
+      "category": "II"
+    },
+    {
+      "symbol": "BANANAS31USDT",
+      "volume": 27381465.737875,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bananas31.png",
+      "category": "II"
+    },
+    {
+      "symbol": "KAIAUSDT",
+      "volume": 27167452.8569,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kaia.png",
+      "category": "II"
+    },
+    {
+      "symbol": "1000000MOGUSDT",
+      "volume": 26968094.51421,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mog.png",
+      "category": "II"
+    },
+    {
+      "symbol": "ARUSDT",
+      "volume": 25698348.3972,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ar.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "TACUSDT",
+      "volume": 24253043.9641,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tac.jpg",
+      "category": "II"
+    },
+    {
+      "symbol": "TRBUSDT",
+      "volume": 24220959.7637,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "trb.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "XTZUSDT",
+      "volume": 23276597.0857,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xtz.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "SUSHIUSDT",
+      "volume": 23194301.6886,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sushi.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "USELESSUSDT",
+      "volume": 22879327.179,
+      "exchanges": ["Bybit"],
+      "logoUrl": "useless.png",
+      "category": "II"
+    },
+    {
+      "symbol": "XMRUSDT",
+      "volume": 22843953.2325,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xmr.svg",
+      "category": "II"
+    },
+    {
+      "symbol": "BOMEUSDT",
+      "volume": 22796486.218062,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bome.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "HAEDALUSDT",
+      "volume": 22305296.214954,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "haedal.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "IOTXUSDT",
+      "volume": 22248261.509329997,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "iotx.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "USUALUSDT",
+      "volume": 22146186.9877,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "usual.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "1INCHUSDT",
+      "volume": 21964929.49,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "1inch.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "volume": 21904050.3391,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "icnt.png",
+      "category": "III"
+    },
+    {
+      "symbol": "HUSDT",
+      "volume": 21902457.61674,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "h.png",
+      "category": "III"
+    },
+    {
+      "symbol": "CAKEUSDT",
+      "volume": 21866023.6391,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cake.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "STRKUSDT",
+      "volume": 21655714.29358,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "strk.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "CKBUSDT",
+      "volume": 21551514.808327,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ckb.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "B3USDT",
+      "volume": 21331246.517591,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "b3.png",
+      "category": "III"
+    },
+    {
+      "symbol": "GOATUSDT",
+      "volume": 21114208.55685,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "goat.png",
+      "category": "III"
+    },
+    {
+      "symbol": "AIXBTUSDT",
+      "volume": 20990032.649919998,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "aixbt.png",
+      "category": "III"
+    },
+    {
+      "symbol": "BDXNUSDT",
+      "volume": 20735807.44329,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bdxn.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "STXUSDT",
+      "volume": 20667031.5004,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "stx.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "PEOPLEUSDT",
+      "volume": 20650700.49449,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "people.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "CELOUSDT",
+      "volume": 20303011.1294,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "celo.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "VICUSDT",
+      "volume": 20269532.1839,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vic.jpeg",
+      "category": "III"
+    },
+    {
+      "symbol": "FLOWUSDT",
+      "volume": 19921952.0367,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "flow.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "HUMAUSDT",
+      "volume": 19737635.582154,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "huma.png",
+      "category": "III"
+    },
+    {
+      "symbol": "ALCHUSDT",
+      "volume": 19593377.50413,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "alch.png",
+      "category": "III"
+    },
+    {
+      "symbol": "MOVEUSDT",
+      "volume": 19347580.059100002,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "move.png",
+      "category": "III"
+    },
+    {
+      "symbol": "LAUNCHCOINUSDT",
+      "volume": 19043715.4537,
+      "exchanges": ["Bybit"],
+      "logoUrl": "launchcoin.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "WUSDT",
+      "volume": 18551774.562339,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "w.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "NXPCUSDT",
+      "volume": 18539088.99534,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "nxpc.png",
+      "category": "III"
+    },
+    {
+      "symbol": "KNCUSDT",
+      "volume": 18399928.1141,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "knc.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "GRTUSDT",
+      "volume": 18074529.98805,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "grt.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "COMPUSDT",
+      "volume": 17734457.173,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "comp.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "KAITOUSDT",
+      "volume": 17607642.1711,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kaito.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "ARKMUSDT",
+      "volume": 17206448.5292,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "arkm.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "BIOUSDT",
+      "volume": 17062668.19965,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bio.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "BSWUSDT",
+      "volume": 17023332.24093,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bsw.png",
+      "category": "III"
+    },
+    {
+      "symbol": "RUNEUSDT",
+      "volume": 16888492.4073,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rune.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "DIAUSDT",
+      "volume": 16837996.8292,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dia.png",
+      "category": "III"
+    },
+    {
+      "symbol": "LAUSDT",
+      "volume": 16514238.10396,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "la.png",
+      "category": "III"
+    },
+    {
+      "symbol": "BERAUSDT",
+      "volume": 15608006.2755,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bera.png",
+      "category": "III"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "volume": 15345298.7882,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "eth.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "IOUSDT",
+      "volume": 15258929.908400001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "io.png",
+      "category": "III"
+    },
+    {
+      "symbol": "TAIKOUSDT",
+      "volume": 15145049.012699999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "taiko.png",
+      "category": "III"
+    },
+    {
+      "symbol": "COOKIEUSDT",
+      "volume": 14987187.5891,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cookie.png",
+      "category": "III"
+    },
+    {
+      "symbol": "BLURUSDT",
+      "volume": 14880713.232590001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "blur.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "SKATEUSDT",
+      "volume": 14873152.78569,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "skate.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "JASMYUSDT",
+      "volume": 14865492.737874001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "jasmy.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "EPICUSDT",
+      "volume": 14671678.230320001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "epic.png",
+      "category": "III"
+    },
+    {
+      "symbol": "AEROUSDT",
+      "volume": 14354884.189410001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "aero.png",
+      "category": "III"
+    },
+    {
+      "symbol": "GRASSUSDT",
+      "volume": 14172590.80895,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "grass.png",
+      "category": "III"
+    },
+    {
+      "symbol": "AXSUSDT",
+      "volume": 14098459.969,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "axs.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "SXTUSDT",
+      "volume": 14058032.82595,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sxt.jpg",
+      "category": "III"
+    },
+    {
+      "symbol": "MANAUSDT",
+      "volume": 13900700.7175,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mana.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "PYTHUSDT",
+      "volume": 13738215.94347,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pyth.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "TUTUSDT",
+      "volume": 13659622.82442,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tut.png",
+      "category": "III"
+    },
+    {
+      "symbol": "MUBARAKUSDT",
+      "volume": 13656214.73684,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mubarak.png",
+      "category": "III"
+    },
+    {
+      "symbol": "USDCUSDT",
+      "volume": 13529666.211576,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "usdc.png",
+      "category": "III"
+    },
+    {
+      "symbol": "DEEPUSDT",
+      "volume": 13501460.84254,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "deep.png",
+      "category": "III"
+    },
+    {
+      "symbol": "LPTUSDT",
+      "volume": 13490127.3427,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "lpt.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "IMXUSDT",
+      "volume": 13271880.4506,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "imx.svg",
+      "category": "III"
+    },
+    {
+      "symbol": "FIDAUSDT",
+      "volume": 12947406.77647,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fida.png",
+      "category": "III"
+    },
+    {
+      "symbol": "ZROUSDT",
+      "volume": 12884574.65456,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zro.jpeg",
+      "category": "III"
+    },
+    {
+      "symbol": "TANSSIUSDT",
+      "volume": 12773660.46452,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tanssi.png",
+      "category": "III"
+    },
+    {
+      "symbol": "FORMUSDT",
+      "volume": 12698172.64498,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "form.png",
+      "category": "III"
+    },
+    {
+      "symbol": "WCTUSDT",
+      "volume": 12652825.9943,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "wct.png",
+      "category": "III"
+    },
+    {
+      "symbol": "NEOUSDT",
+      "volume": 12547991.341599999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "neo.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "FXSUSDT",
+      "volume": 12497982.77995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fxs.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "volume": 12151216.8448,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "btc.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "MASKUSDT",
+      "volume": 11945027.937,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mask.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "ZKUSDT",
+      "volume": 11872555.358169999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zk.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "IOTAUSDT",
+      "volume": 11824994.045400001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "iota.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "THETAUSDT",
+      "volume": 11784396.1778,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "theta.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "SWELLUSDT",
+      "volume": 11748681.10396,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "swell.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "ILVUSDT",
+      "volume": 11675464.0166,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ilv.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "RPLUSDT",
+      "volume": 11501754.518299999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rpl.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "DOGSUSDT",
+      "volume": 11426571.775952801,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dogs.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "CHILLGUYUSDT",
+      "volume": 11359516.109390002,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "chillguy.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "KAVAUSDT",
+      "volume": 11294588.193,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kava.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "GRIFFAINUSDT",
+      "volume": 11289376.565720001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "griffain.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "SWARMSUSDT",
+      "volume": 11288302.64423,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "swarms.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "REDUSDT",
+      "volume": 11261179.3713,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "red.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "SAGAUSDT",
+      "volume": 11148413.46171,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "saga.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "LQTYUSDT",
+      "volume": 11146149.80058,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "lqty.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "ASPUSDT",
+      "volume": 11132085.4281,
+      "exchanges": ["Bybit"],
+      "logoUrl": "asp.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "DOODUSDT",
+      "volume": 11094293.9489096,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dood.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "MELANIAUSDT",
+      "volume": 11031773.892349001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "melania.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "REZUSDT",
+      "volume": 10994331.27788,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rez.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "ACHUSDT",
+      "volume": 10861609.697828,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ach.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "SIGNUSDT",
+      "volume": 10860181.72123,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sign.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "HFTUSDT",
+      "volume": 10841699.27836,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hft.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "BANANAUSDT",
+      "volume": 10815030.7766,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "banana.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "PIPPINUSDT",
+      "volume": 10814746.26647,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pippin.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "SNXUSDT",
+      "volume": 10805595.0563,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "snx.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "GMTUSDT",
+      "volume": 10735628.10885,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "gmt.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "ORCAUSDT",
+      "volume": 10642927.0761,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "orca.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "OBOLUSDT",
+      "volume": 10635309.42894,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "obol.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "AUCTIONUSDT",
+      "volume": 10503054.33263,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "auction.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "MANTAUSDT",
+      "volume": 10396045.42701,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "manta.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "SQDUSDT",
+      "volume": 10363955.3162,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sqd.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "ARCUSDT",
+      "volume": 10294812.996849999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "arc.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "1000LUNCUSDT",
+      "volume": 10256403.28686,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "lunc.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "TSTBSCUSDT",
+      "volume": 10249506.6914,
+      "exchanges": ["Bybit"],
+      "logoUrl": "",
+      "category": "IV"
+    },
+    {
+      "symbol": "MORPHOUSDT",
+      "volume": 9813301.8705,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "morpho.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "volume": 9574288.090691,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "portal.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "USTCUSDT",
+      "volume": 9522539.085863,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ustc.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "ALICEUSDT",
+      "volume": 9432528.8405,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "alice.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "CATIUSDT",
+      "volume": 9390179.23543,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cati.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "STOUSDT",
+      "volume": 9236216.57805,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sto.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "BLASTUSDT",
+      "volume": 9121067.8995,
+      "exchanges": ["Bybit"],
+      "logoUrl": "blast.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "MAVUSDT",
+      "volume": 9110631.81717,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mav.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "ATHUSDT",
+      "volume": 9097217.05283,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ath.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "MEWUSDT",
+      "volume": 8979075.49571,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mew.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "AUSDT",
+      "volume": 8967776.56882,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "a.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "XAIUSDT",
+      "volume": 8743296.78008,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xai.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "AINUSDT",
+      "volume": 8657992.19945,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ain.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "1000NEIROCTOUSDT",
+      "volume": 8623478.9872,
+      "exchanges": ["Bybit"],
+      "logoUrl": "",
+      "category": "IV"
+    },
+    {
+      "symbol": "SSVUSDT",
+      "volume": 8618532.73819,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ssv.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "volume": 8590083.8952,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "jellyjelly.webp",
+      "category": "IV"
+    },
+    {
+      "symbol": "AXLUSDT",
+      "volume": 8549757.24284,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "axl.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "LISTAUSDT",
+      "volume": 8459324.8357,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "lista.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "RVNUSDT",
+      "volume": 8415738.69975,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rvn.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "CETUSUSDT",
+      "volume": 8360121.62815,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cetus.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "CHZUSDT",
+      "volume": 8248177.93625,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "chz.svg",
+      "category": "IV"
+    },
+    {
+      "symbol": "HMSTRUSDT",
+      "volume": 8179745.0627208,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hmstr.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "volume": 8174980.3848,
+      "exchanges": ["Bybit"],
+      "logoUrl": "xaut.png",
+      "category": "IV"
+    },
+    {
+      "symbol": "PONKEUSDT",
+      "volume": 8076427.20222,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ponke.jpg",
+      "category": "IV"
+    },
+    {
+      "symbol": "AVAAIUSDT",
+      "volume": 8040075.3111499995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "",
+      "category": "IV"
+    },
+    {
+      "symbol": "RSRUSDT",
+      "volume": 7832191.0023,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rsr.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "ANIMEUSDT",
+      "volume": 7821676.7199,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "anime.png",
+      "category": "V"
+    },
+    {
+      "symbol": "FLMUSDT",
+      "volume": 7814788.0609,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "flm.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BANUSDT",
+      "volume": 7810608.34366,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ban.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "EGLDUSDT",
+      "volume": 7505602.5159,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "egld.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "UXLINKUSDT",
+      "volume": 7466863.3813,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "uxlink.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "SOLVUSDT",
+      "volume": 7414925.4852599995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "solv.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "ZENUSDT",
+      "volume": 7402437.258400001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zen.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "ZEREBROUSDT",
+      "volume": 7388995.35912,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zerebro.png",
+      "category": "V"
+    },
+    {
+      "symbol": "SOONUSDT",
+      "volume": 7346089.27881,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "soon.png",
+      "category": "V"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "volume": 7310746.7974,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "qnt.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "WALUSDT",
+      "volume": 7310470.4313,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "wal.png",
+      "category": "V"
+    },
+    {
+      "symbol": "SUPERUSDT",
+      "volume": 7196357.3265,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "super.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "DEGENUSDT",
+      "volume": 7114091.440935001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "degen.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BBUSDT",
+      "volume": 7097847.62159,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bb.jpeg",
+      "category": "V"
+    },
+    {
+      "symbol": "GLMUSDT",
+      "volume": 7089262.67691,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "glm.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "FUSDT",
+      "volume": 7030205.502575,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "f.png",
+      "category": "V"
+    },
+    {
+      "symbol": "ROSEUSDT",
+      "volume": 6961068.04268,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rose.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "ONEUSDT",
+      "volume": 6945987.73546,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "one.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "OGUSDT",
+      "volume": 6893233.3403,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "og.png",
+      "category": "V"
+    },
+    {
+      "symbol": "DMCUSDT",
+      "volume": 6877693.533678,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "",
+      "category": "V"
+    },
+    {
+      "symbol": "PLUMEUSDT",
+      "volume": 6865389.2325,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "plume.png",
+      "category": "V"
+    },
+    {
+      "symbol": "ACTUSDT",
+      "volume": 6850784.63249,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "act.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "BUSDT",
+      "volume": 6802475.966080001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "b.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "DEXEUSDT",
+      "volume": 6737562.99801,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dexe.png",
+      "category": "V"
+    },
+    {
+      "symbol": "FISUSDT",
+      "volume": 6662529.73087,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "fis.png",
+      "category": "V"
+    },
+    {
+      "symbol": "ANKRUSDT",
+      "volume": 6593203.42206,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ankr.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "UMAUSDT",
+      "volume": 6569194.5582,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "uma.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "AERGOUSDT",
+      "volume": 6538778.34973,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "aergo.png",
+      "category": "V"
+    },
+    {
+      "symbol": "TOKENUSDT",
+      "volume": 6423024.40211,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "token.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "TAIUSDT",
+      "volume": 6358576.9326,
+      "exchanges": ["Bybit"],
+      "logoUrl": "tai.png",
+      "category": "V"
+    },
+    {
+      "symbol": "THEUSDT",
+      "volume": 6299285.715050001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "the.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "1000TOSHIUSDT",
+      "volume": 6275012.4035,
+      "exchanges": ["Bybit"],
+      "logoUrl": "toshi.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "MOCAUSDT",
+      "volume": 6209066.37423,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "moca.jpeg",
+      "category": "V"
+    },
+    {
+      "symbol": "AIUSDT",
+      "volume": 6007372.32424,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ai.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "HIPPOUSDT",
+      "volume": 5999340.0512109995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hippo.png",
+      "category": "V"
+    },
+    {
+      "symbol": "STORJUSDT",
+      "volume": 5998523.4255,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "storj.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "MINAUSDT",
+      "volume": 5960482.5831,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mina.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "GMXUSDT",
+      "volume": 5910794.76476,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "gmx.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "CYBERUSDT",
+      "volume": 5881459.9013,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cyber.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "KDAUSDT",
+      "volume": 5851400.07,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kda.png",
+      "category": "V"
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "volume": 5756378.08598,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bigtime.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "ZBCNUSDT",
+      "volume": 5735101.0367,
+      "exchanges": ["Bybit"],
+      "logoUrl": "zbcn.jpeg",
+      "category": "V"
+    },
+    {
+      "symbol": "ZILUSDT",
+      "volume": 5675835.81675,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zil.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "KSMUSDT",
+      "volume": 5642247.4878,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ksm.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BMTUSDT",
+      "volume": 5636028.33505,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bmt.png",
+      "category": "V"
+    },
+    {
+      "symbol": "DUCKUSDT",
+      "volume": 5545442.8892,
+      "exchanges": ["Bybit"],
+      "logoUrl": "duck.webp",
+      "category": "V"
+    },
+    {
+      "symbol": "ZRXUSDT",
+      "volume": 5409666.6788,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zrx.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BRUSDT",
+      "volume": 5395425.51603,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "br.png",
+      "category": "V"
+    },
+    {
+      "symbol": "MOVRUSDT",
+      "volume": 5289614.9047,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "movr.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "YFIUSDT",
+      "volume": 5252839.6702,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "yfi.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "ENJUSDT",
+      "volume": 5203004.74183,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "enj.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "QTUMUSDT",
+      "volume": 5188138.7182,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "qtum.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BATUSDT",
+      "volume": 5169188.676,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bat.jpg",
+      "category": "V"
+    },
+    {
+      "symbol": "CROUSDT",
+      "volume": 5134480.3808,
+      "exchanges": ["Bybit"],
+      "logoUrl": "cro.png",
+      "category": "V"
+    },
+    {
+      "symbol": "MEUSDT",
+      "volume": 4998071.77489,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "me.png",
+      "category": "V"
+    },
+    {
+      "symbol": "SPELLUSDT",
+      "volume": 4979068.55338,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "spell.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "DASHUSDT",
+      "volume": 4833831.777799999,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dash.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "TRUUSDT",
+      "volume": 4821902.34579,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "tru.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "BAKEUSDT",
+      "volume": 4810830.7299999995,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bake.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "API3USDT",
+      "volume": 4796136.4706,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "api3.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "LUNA2USDT",
+      "volume": 4786047.3266,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "luna2.svg",
+      "category": "V"
+    },
+    {
+      "symbol": "VANRYUSDT",
+      "volume": 4776270.88126,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vanry.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "FRAGUSDT",
+      "volume": 4767102.6188,
+      "exchanges": ["Bybit"],
+      "logoUrl": "frag.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "COTIUSDT",
+      "volume": 4733641.42336,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "coti.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "SAROSUSDT",
+      "volume": 4703418.7769,
+      "exchanges": ["Bybit"],
+      "logoUrl": "saros.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "CLANKERUSDT",
+      "volume": 4690123.3847,
+      "exchanges": ["Bybit"],
+      "logoUrl": "clanker.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "ZETAUSDT",
+      "volume": 4660524.7495,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zeta.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "SONICUSDT",
+      "volume": 4637714.670700001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sonic.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "DRIFTUSDT",
+      "volume": 4609458.4635,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "drift.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "VOXELUSDT",
+      "volume": 4594693.87943,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "voxel.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "1000RATSUSDT",
+      "volume": 4566211.95244,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "rats.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "YGGUSDT",
+      "volume": 4546423.842,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ygg.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "IDUSDT",
+      "volume": 4523516.96331,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "id.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "DYMUSDT",
+      "volume": 4488693.00204,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "dym.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "PIXELUSDT",
+      "volume": 4476939.32354,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "pixel.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "HOOKUSDT",
+      "volume": 4460221.667950001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hook.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "AGIUSDT",
+      "volume": 4459539.1259,
+      "exchanges": ["Bybit"],
+      "logoUrl": "agi.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "WOOUSDT",
+      "volume": 4425639.577570001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "woo.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "PROMPTUSDT",
+      "volume": 4348105.6838,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "prompt.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "COWUSDT",
+      "volume": 4302010.6618,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "cow.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "LRCUSDT",
+      "volume": 4212873.1164,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "lrc.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "METISUSDT",
+      "volume": 4212192.0998,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "metis.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "AEVOUSDT",
+      "volume": 4192864.30001,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "aevo.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "C98USDT",
+      "volume": 4066101.0606000004,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "c98.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "KMNOUSDT",
+      "volume": 4027942.6034899997,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "kmno.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "HIFIUSDT",
+      "volume": 3920787.52089,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "hifi.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "IDEXUSDT",
+      "volume": 3893051.4232,
+      "exchanges": ["Bybit"],
+      "logoUrl": "idex.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ARKUSDT",
+      "volume": 3872898.5545,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ark.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "BSVUSDT",
+      "volume": 3852634.7162,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bsv.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "XCNUSDT",
+      "volume": 3845351.47552,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xcn.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ELXUSDT",
+      "volume": 3832998.3399,
+      "exchanges": ["Bybit"],
+      "logoUrl": "elx.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "JOEUSDT",
+      "volume": 3823307.51982,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "joe.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "volume": 3819085.7021,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "zec.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "SHELLUSDT",
+      "volume": 3790702.8208000003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "shell.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "SLPUSDT",
+      "volume": 3698790.669141,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "slp.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ALPHAUSDT",
+      "volume": 3672862.83839,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "alpha.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "BELUSDT",
+      "volume": 3615260.0056,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "bel.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "1000TURBOUSDT",
+      "volume": 3587889.0873,
+      "exchanges": ["Bybit"],
+      "logoUrl": "turbo.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "SXPUSDT",
+      "volume": 3572814.7258,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "sxp.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "VELVETUSDT",
+      "volume": 3530527.16221,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "velvet.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "WAVESUSDT",
+      "volume": 3529979.2501,
+      "exchanges": ["Bybit"],
+      "logoUrl": "waves.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "EDUUSDT",
+      "volume": 3520586.9382,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "edu.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "GASUSDT",
+      "volume": 3508211.0635,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "gas.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "TUSDT",
+      "volume": 3501033.41801,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "t.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "VANAUSDT",
+      "volume": 3476614.33434,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vana.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "PHBUSDT",
+      "volume": 3432241.6021999996,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "phb.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "CELRUSDT",
+      "volume": 3426940.61862,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "celr.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "ICXUSDT",
+      "volume": 3419489.2431,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "icx.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "NMRUSDT",
+      "volume": 3414565.3063000003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "nmr.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "CTCUSDT",
+      "volume": 3403417.8581,
+      "exchanges": ["Bybit"],
+      "logoUrl": "ctc.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "NILUSDT",
+      "volume": 3382212.63653,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "nil.jpg",
+      "category": "VI"
+    },
+    {
+      "symbol": "EPTUSDT",
+      "volume": 3350015.937488,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ept.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "OGNUSDT",
+      "volume": 3304553.4691999997,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ogn.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "BANDUSDT",
+      "volume": 3223916.8443,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "band.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "XEMUSDT",
+      "volume": 3220012.0504,
+      "exchanges": ["Bybit"],
+      "logoUrl": "xem.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ONTUSDT",
+      "volume": 3210634.8608,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ont.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "CHRUSDT",
+      "volume": 3160948.8939,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "chr.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "MTLUSDT",
+      "volume": 3125860.5121,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "mtl.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "volume": 3104443.8718600003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "vvv.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "MERLUSDT",
+      "volume": 3089125.74857,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "merl.jpeg",
+      "category": "VI"
+    },
+    {
+      "symbol": "SKLUSDT",
+      "volume": 3079944.93528,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "skl.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "ATAUSDT",
+      "volume": 3069080.4257,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ata.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "CTKUSDT",
+      "volume": 3051393.2975,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "ctk.png",
+      "category": "VI"
+    },
+    {
+      "symbol": "XVGUSDT",
+      "volume": 3050809.0847630003,
+      "exchanges": ["Binance", "Bybit"],
+      "logoUrl": "xvg.svg",
+      "category": "VI"
+    },
+    {
+      "symbol": "AUDIOUSDT",
+      "volume": 3002188.262,
+      "exchanges": ["Bybit"],
+      "logoUrl": "audio.svg",
+      "category": "VI"
+    }
+  ]
+}
